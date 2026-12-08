@@ -114,7 +114,7 @@ npm run verify:public-boundary
 
 ## Next
 
-- Read the [public contract](./README.md#harmonic-v400-public-contract).
+- Read the [public contract](./V4_PUBLIC_BOUNDARY.md).
 - Inspect the [Node example](./examples/node-evaluate.js).
 - Inspect the [Python example](./examples/python_evaluate.py).
 - Review the [frozen public evidence](./evidence/decision-engineering/t4-v1.1/).

@@ -1,4 +1,13 @@
-# SCGA-BS-003 → BS-005 — Preserved Examination Lineage
+# Harmonic Public Reference
+
+If approval changes after an AI workflow queues an action, the system needs to determine whether that approval still stands before the action takes effect. This repository provides Harmonic’s public v4 contract, reference evaluator, SDK examples, and preserved examination evidence.
+
+- **Run the reference demo.** See how an NDA disclosure responds to a change in authority with `npm run example:raw-vs-governed`. The default scenario uses local synthetic data.
+- **Integrate the evaluator.** Follow the [Quickstart](QUICKSTART.md) and the [public contract](V4_PUBLIC_BOUNDARY.md).
+- **Inspect the evidence.** Read the preserved SCGA examination lineage below and use the [public boundary guide](V4_PUBLIC_BOUNDARY.md) to interpret each artifact.
+- **Test the receiver.** The companion [Harmonic Public Test Harness](https://github.com/zlomke76-del/harmonic-test-harness) includes a credential-free refund scenario and a live API integration example.
+
+## SCGA-BS-003 → BS-005 — Preserved Examination Lineage
 
 ## External EU AI Act article mapping — Veil V21 (May 2026)
 
