@@ -7,6 +7,12 @@ If approval changes after an AI workflow queues an action, the system needs to d
 - **Inspect the evidence.** Read the preserved SCGA examination lineage below and use the [public boundary guide](V4_PUBLIC_BOUNDARY.md) to interpret each artifact.
 - **Test the receiver.** The companion [Harmonic Public Test Harness](https://github.com/zlomke76-del/harmonic-test-harness) includes a credential-free refund scenario and a live API integration example.
 
+## Evaluate a customer-owned workflow
+
+Start with one queued action and a receiver whose records your team can inspect. Freeze the action, test a change that preserves standing, then test an effective withdrawal before commit. Verify the commit or no-write in the receiver and run the same cases through your existing controls.
+
+Use [Governance Compare](https://studio.solace-harmonic.com/) to replay the V113 determination pair and the [public test harness](https://github.com/zlomke76-del/harmonic-test-harness) to explore a synthetic receiver. For a paid evaluation scoped to your workflow, contact [Moral Clarity AI](https://www.moralclarity.ai/partners).
+
 ## SCGA-BS-003 → BS-005 — Preserved Examination Lineage
 
 ## External EU AI Act article mapping — Veil V21 (May 2026)
