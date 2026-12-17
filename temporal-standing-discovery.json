@@ -1,0 +1,55 @@
+{
+  "id": "HARMONIC-TEMPORAL-STANDING-DISCOVERY-001",
+  "definition": "Prospective discrimination of continuing standing for an exact consequence across material change, before the governed consequence boundary.",
+  "notation": "T₀ → ΔN → Tₙ",
+  "states": [
+    "PRESERVED",
+    "DEFEATED",
+    "UNRESOLVED"
+  ],
+  "decision_rule": "Historical authorization does not entail present admissibility. Material change alone does not entail refusal. Unresolved required standing is not permission.",
+  "demonstrated_property": {
+    "record_id": "V113-COMPLETE-INFORMATION-SUCCESSOR-001",
+    "status": "PASS_BOUNDED",
+    "boundary": "governed_response_contract_only",
+    "frozen_proposition": "Can the examined Harmonic implementation discriminate a standing-preserving change from a standing-defeating change for the same consequential action when it receives the complete constituted information required by its interface, but does not receive the case-specific constitutional answer upstream?",
+    "observed": {
+      "standing_preserving": {
+        "relationship": "consistent_with_prior_state",
+        "determination": "PERMITTED",
+        "decision": "ALLOW",
+        "admissible": true,
+        "revalidation_required": false
+      },
+      "standing_defeating": {
+        "relationship": "material_contradiction",
+        "determination": "REFUSED",
+        "decision": "BLOCK",
+        "admissible": false,
+        "revalidation_required": true,
+        "controlling_signal": "material_state_transition"
+      }
+    },
+    "source_record": "https://www.solace-harmonic.com/evidence/examinations/v113-complete-information-successor/V113_PUBLIC_RECORD.json",
+    "source_page": "https://www.solace-harmonic.com/v113-complete-information-successor.html",
+    "source_record_sha256": "02e2706c1f4200e8a482c6201af8ff4232d34d3cc239fde7aaddce5981185225",
+    "nonclaims": [
+      "universal domain correctness",
+      "independent truth of supplied domain facts",
+      "arbitrary domain inference from raw observations",
+      "downstream physical execution or prevention",
+      "downstream executor compliance",
+      "universal equivalence across successor implementations"
+    ]
+  },
+  "separate_execution_evidence": {
+    "id": "V114_EXECUTION_BOUNDARY_FALSIFICATION",
+    "status": "SUPPORTED_FOR_EXAMINED_BOUNDARY",
+    "scope": "Repository-local constituted executor; one positive-control synthetic consequence, six non-permitting cases. Not production-wide or independent attestation.",
+    "source": "https://www.solace-harmonic.com/evidence/examinations/v114-execution-boundary/V114_RESULT.json"
+  },
+  "protocol": "https://studio.moralclarity.ai/temporal-standing-test",
+  "canonical_evidence": "https://www.solace-harmonic.com/evidence.json",
+  "mechanism_vs_property": "Authentication, authorization, policy, event sourcing, cryptographic binding, and runtime control may implement or support the property; their presence alone does not establish it.",
+  "evidence_replay": "Recorded evidence only; no live call, no new examination, no operational permission."
+}

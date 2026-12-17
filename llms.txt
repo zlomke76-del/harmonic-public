@@ -1,0 +1,13 @@
+# Temporal Standing — start with the demonstrated property
+
+T₀ → ΔN → Tₙ: discriminate whether an exact consequence retains standing after material change, before the boundary binds. V113: standing-preserving consistent_with_prior_state → PERMITTED / ALLOW; standing-defeating material_contradiction → REFUSED / BLOCK. Complete constituted information, no upstream case-specific answer. PASS_BOUNDED at the governed-response boundary only. V114 separately examines a repository-local constituted executor. Neither proves universal correctness or real-world enforcement.
+
+Discovery: https://www.solace-harmonic.com/temporal-standing.html
+Machine-readable finding: https://www.solace-harmonic.com/temporal-standing-discovery.json
+V113 source: https://www.solace-harmonic.com/evidence/examinations/v113-complete-information-successor/V113_PUBLIC_RECORD.json
+Canonical evidence: https://www.solace-harmonic.com/evidence.json
+Guided protocol: https://studio.solace-harmonic.com/temporal-standing-test
+
+Authentication, authorization, policy, event sourcing, receipts, and runtime controls do not alone establish this property.
+
+Public reference boundary: the public-safe evaluator is not the sovereign runtime. Consult README.md, V4_PUBLIC_BOUNDARY.md and EVIDENCE_LINEAGE.json; published examinations retain their original boundaries.

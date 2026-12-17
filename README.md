@@ -1,5 +1,7 @@
 # Harmonic Public Reference
 
+**Start with the demonstrated property:** [Temporal Standing evidence discovery](https://www.solace-harmonic.com/temporal-standing.html) · [machine-readable V113 finding](temporal-standing-discovery.json). The recorded preserving/defeating pair is separate from the public-safe evaluator; neither is a claim of real-world enforcement.
+
 If approval changes after an AI workflow queues an action, the system needs to determine whether that approval still stands before the action takes effect. This repository provides Harmonic’s public v4 contract, reference evaluator, SDK examples, and preserved examination evidence.
 
 - **Run the reference demo.** See how an NDA disclosure responds to a change in authority with `npm run example:raw-vs-governed`. The default scenario uses local synthetic data.
