@@ -63,3 +63,11 @@ Operational/private surfaces remain excluded, including:
 - sovereign production constitutional-runtime source.
 
 The remaining repository contains no intended production secrets and requires no private infrastructure credentials for its reference/demo mode.
+
+## 2026-12-27 — Independent Stripe test-mode examination (V4.1.8)
+
+Independent, unpaid examination by Rafiul Islam Khan, 27 December 2026. Mixed, bounded findings. Valid standing permitted one observed test refund; queued withdrawal and completed-action exhaustion were named in non-permitting determinations acted on by the application gate. Case 4a preserved a post-check withdrawal prevention failure; Case 4b remained inconclusive at processor commitment. The control cases, additional review blocks and transport limitation are preserved in the full report. Not a certification, endorsement or security audit.
+
+One run per case in Stripe test mode, using $100 test payments and $10 partial refunds. Secure Execution was disabled. Harmonic evaluated application-supplied authority facts; the examiner’s application gate sent or held requests. Processor records were supplied and reviewed offline, not independently retrieved by MCAI. No live-payment, load, reliability, processor-side prevention or universal correctness claim is earned. This is not a Stripe partnership, customer deployment or commercial engagement.
+
+[Published record](https://www.solace-harmonic.com/evidence/examinations/stripe-refund-v418-2026-12-27/stripe-refund-examination-v418.html) · [Preserved evidence](evidence/examinations/stripe-refund-v418-2026-12-27/README.md). The public reference evaluator and version are unchanged.
