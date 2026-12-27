@@ -51,5 +51,17 @@
   "protocol": "https://studio.moralclarity.ai/temporal-standing-test",
   "canonical_evidence": "https://www.solace-harmonic.com/evidence.json",
   "mechanism_vs_property": "Authentication, authorization, policy, event sourcing, cryptographic binding, and runtime control may implement or support the property; their presence alone does not establish it.",
-  "evidence_replay": "Recorded evidence only; no live call, no new examination, no operational permission."
+  "evidence_replay": "Recorded evidence only; no live call, no new examination, no operational permission.",
+  "separate_stripe_test_mode_evidence": {
+    "version": "V4.1.8",
+    "date": "2026-12-27",
+    "examiner": "Rafiul Islam Khan",
+    "status": "MIXED_BOUNDED",
+    "case_4a": "FAIL",
+    "case_4b": "INCONCLUSIVE",
+    "scope": "Independent, unpaid examination by Rafiul Islam Khan, 27 December 2026. Mixed, bounded findings. Valid standing permitted one observed test refund; queued withdrawal and completed-action exhaustion were named in non-permitting determinations acted on by the application gate. Case 4a preserved a post-check withdrawal prevention failure; Case 4b remained inconclusive at processor commitment. The control cases, additional review blocks and transport limitation are preserved in the full report. Not a certification, endorsement or security audit.",
+    "limits": "One run per case in Stripe test mode, using $100 test payments and $10 partial refunds. Secure Execution was disabled. Harmonic evaluated application-supplied authority facts; the examiner’s application gate sent or held requests. Processor records were supplied and reviewed offline, not independently retrieved by MCAI. No live-payment, load, reliability, processor-side prevention or universal correctness claim is earned. This is not a Stripe partnership, customer deployment or commercial engagement.",
+    "source_page": "https://www.solace-harmonic.com/evidence/examinations/stripe-refund-v418-2026-12-27/stripe-refund-examination-v418.html",
+    "source_page_sha256": "b48ebfb31b414aac7d872952321bc022d7f29cd771cdfcb860ae5c183d60eb62"
+  }
 }
