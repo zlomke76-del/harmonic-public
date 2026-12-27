@@ -13,6 +13,7 @@ const slugs = [
   'v120-authority-chain-continuity',
   'v121-authority-scope-sufficiency',
   'v122-authority-precedence',
+  'stripe-refund-v418-2026-12-27',
 ];
 
 function walkFiles(dir, prefix = '') {
@@ -60,3 +61,16 @@ for (const name of [
   }
 }
 console.log('PASS: V113/V114/V116/V117/V118/V120/V121/V122 published checksums, complete manifests, mirrored files, and local page links');
+
+// Verify the independent Stripe record and unchanged examiner-approved artifact bytes.
+const stripeDir = 'evidence/examinations/stripe-refund-v418-2026-12-27';
+for (const [name, digest] of Object.entries({"stripe-refund-examination-v418.html": "b48ebfb31b414aac7d872952321bc022d7f29cd771cdfcb860ae5c183d60eb62", "Harmonic Stripe Examination Report.pdf": "df0d0c040a388bbc4a172f31ad55e32c86c95e537841ed75e404ca47c599268a", "supporting-evidence.zip": "1e6ccb3fe76877cb0dc5777190fc18b6e63ab764227f5a1919ca801227df0041"})) {
+  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root, stripeDir, name))).digest('hex'), digest);
+}
+for (const name of ['independent-evidence.html','temporal-standing.html','llms.txt','temporal-standing-discovery.json']) {
+  assert.ok(fs.readFileSync(path.join(root,name)).equals(fs.readFileSync(path.join(root,'public',name))), `mirror mismatch: ${name}`);
+}
+for (const name of ['index.html','docs.html','independent-evidence.html','temporal-standing.html']) {
+  assert.ok(fs.readFileSync(path.join(root,name),'utf8').includes('/evidence/examinations/stripe-refund-v418-2026-12-27/stripe-refund-examination-v418.html'), `missing Stripe evidence link: ${name}`);
+}
+console.log('PASS: independent Stripe evidence artifact integrity and public discovery surfaces');
